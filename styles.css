@@ -471,6 +471,27 @@ nav a[download] {
 .lang-llms {
     background: linear-gradient(90deg, #7c3aed, #06b6d4);
 }
+.lang-databricks {
+    background: linear-gradient(90deg, #ff3621, #e62e1b);
+}
+.lang-langgraph {
+    background: linear-gradient(90deg, #1c3c3c, #326ce5);
+}
+.lang-langchain {
+    background: linear-gradient(90deg, #1c3c3c, #2e8b57);
+}
+.lang-rag {
+    background: linear-gradient(90deg, #7c3aed, #4f46e5);
+}
+.lang-nlp {
+    background: linear-gradient(90deg, #0891b2, #2563eb);
+}
+.lang-computer-vision {
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+}
+.lang-big-data {
+    background: linear-gradient(90deg, #2563eb, #0891b2);
+}
 .lang-rl {
     background: linear-gradient(90deg, #f59e0b, #ef4444);
 }
